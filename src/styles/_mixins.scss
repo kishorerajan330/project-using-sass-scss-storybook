@@ -1,0 +1,11 @@
+@mixin theme($mode) {
+  @if $mode == light {
+    background-color: #ffffff;
+    color: #0f172a;
+    border: 1px solid #e5e7eb;
+  } @else if $mode == dark {
+    background-color: #0f172a;
+    color: #f8fafc;
+    border: 1px solid #334155;
+  }
+}
